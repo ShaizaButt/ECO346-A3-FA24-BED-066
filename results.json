@@ -1,0 +1,408 @@
+{
+ "k": 66,
+ "focus_iso3": "FRO",
+ "focus_name": "Faroe Islands",
+ "raw_rows_codes": 266,
+ "meta_rows": 265,
+ "codes_not_in_meta": [
+  "INX"
+ ],
+ "economies": 217,
+ "economies_with_2023": 174,
+ "map_units": 177,
+ "join_ISO_A3": 141,
+ "join_ISO_A3_EH": 143,
+ "join_ADM0_A3": 142,
+ "best_key": "ISO_A3_EH",
+ "antijoin_map_no_value": [
+  [
+   "Western Sahara",
+   "ESH"
+  ],
+  [
+   "Somalia",
+   "SOM"
+  ],
+  [
+   "Chad",
+   "TCD"
+  ],
+  [
+   "Falkland Islands",
+   "FLK"
+  ],
+  [
+   "Greenland",
+   "GRL"
+  ],
+  [
+   "French Southern and Antarctic Lands",
+   "ATF"
+  ],
+  [
+   "Puerto Rico",
+   "PRI"
+  ],
+  [
+   "Cuba",
+   "CUB"
+  ],
+  [
+   "Togo",
+   "TGO"
+  ],
+  [
+   "Central African Republic",
+   "CAF"
+  ],
+  [
+   "Republic of the Congo",
+   "COG"
+  ],
+  [
+   "Gabon",
+   "GAB"
+  ],
+  [
+   "Equatorial Guinea",
+   "GNQ"
+  ],
+  [
+   "United Arab Emirates",
+   "ARE"
+  ],
+  [
+   "Vanuatu",
+   "VUT"
+  ],
+  [
+   "Myanmar",
+   "MMR"
+  ],
+  [
+   "Vietnam",
+   "VNM"
+  ],
+  [
+   "North Korea",
+   "PRK"
+  ],
+  [
+   "Afghanistan",
+   "AFG"
+  ],
+  [
+   "Turkmenistan",
+   "TKM"
+  ],
+  [
+   "Iran",
+   "IRN"
+  ],
+  [
+   "Syria",
+   "SYR"
+  ],
+  [
+   "New Caledonia",
+   "NCL"
+  ],
+  [
+   "New Zealand",
+   "NZL"
+  ],
+  [
+   "Taiwan",
+   "TWN"
+  ],
+  [
+   "Brunei",
+   "BRN"
+  ],
+  [
+   "Eritrea",
+   "ERI"
+  ],
+  [
+   "Yemen",
+   "YEM"
+  ],
+  [
+   "Antarctica",
+   "ATA"
+  ],
+  [
+   "Northern Cyprus",
+   "-99"
+  ],
+  [
+   "Libya",
+   "LBY"
+  ],
+  [
+   "Somaliland",
+   "-99"
+  ],
+  [
+   "Kosovo",
+   "-99"
+  ],
+  [
+   "South Sudan",
+   "SSD"
+  ]
+ ],
+ "antijoin_econ_no_map_unit": [
+  "ABW",
+  "AND",
+  "ASM",
+  "ATG",
+  "BHR",
+  "BMU",
+  "BRB",
+  "CHI",
+  "COM",
+  "CPV",
+  "CUW",
+  "CYM",
+  "DMA",
+  "FRO",
+  "FSM",
+  "GIB",
+  "GRD",
+  "GUM",
+  "HKG",
+  "IMN",
+  "KIR",
+  "KNA",
+  "LCA",
+  "LIE",
+  "MAC",
+  "MAF",
+  "MCO",
+  "MDV",
+  "MHL",
+  "MLT",
+  "MNP",
+  "MUS",
+  "NRU",
+  "PLW",
+  "PYF",
+  "SGP",
+  "SMR",
+  "STP",
+  "SXM",
+  "SYC",
+  "TCA",
+  "TON",
+  "TUV",
+  "VCT",
+  "VGB",
+  "VIR",
+  "WSM",
+  "XKX"
+ ],
+ "antijoin_econ_no_map_unit_WITH_2023_value": [
+  "ABW",
+  "AND",
+  "ATG",
+  "BMU",
+  "COM",
+  "CPV",
+  "CUW",
+  "CYM",
+  "DMA",
+  "FRO",
+  "GRD",
+  "HKG",
+  "KIR",
+  "KNA",
+  "LCA",
+  "MAC",
+  "MDV",
+  "MHL",
+  "MLT",
+  "MUS",
+  "NRU",
+  "PLW",
+  "SMR",
+  "STP",
+  "SXM",
+  "SYC",
+  "TON",
+  "TUV",
+  "VCT",
+  "WSM",
+  "XKX"
+ ],
+ "ISO_A3_minus99": [
+  "Norway",
+  "France",
+  "Northern Cyprus",
+  "Somaliland",
+  "Kosovo"
+ ],
+ "recoded": [
+  "Kosovo",
+  "-99 -> XKX"
+ ],
+ "final_with_value": 144,
+ "focus_2023": 4.21699187030138,
+ "focus_in_map": false,
+ "focus_in_econ": true,
+ "area_table": [
+  {
+   "Continent": "Asia",
+   "Web Mercator (EPSG:3857)": 14.4,
+   "Equal Earth (EPSG:8857)": 23.1,
+   "Difference (pp)": -8.7
+  },
+  {
+   "Continent": "Africa",
+   "Web Mercator (EPSG:3857)": 10.2,
+   "Equal Earth (EPSG:8857)": 22.2,
+   "Difference (pp)": -12.0
+  },
+  {
+   "Continent": "North America",
+   "Web Mercator (EPSG:3857)": 34.6,
+   "Equal Earth (EPSG:8857)": 18.1,
+   "Difference (pp)": 16.5
+  },
+  {
+   "Continent": "Europe",
+   "Web Mercator (EPSG:3857)": 31.1,
+   "Equal Earth (EPSG:8857)": 17.1,
+   "Difference (pp)": 14.0
+  },
+  {
+   "Continent": "South America",
+   "Web Mercator (EPSG:3857)": 6.4,
+   "Equal Earth (EPSG:8857)": 13.2,
+   "Difference (pp)": -6.8
+  },
+  {
+   "Continent": "Oceania",
+   "Web Mercator (EPSG:3857)": 3.3,
+   "Equal Earth (EPSG:8857)": 6.3,
+   "Difference (pp)": -3.0
+  },
+  {
+   "Continent": "Seven seas (open ocean)",
+   "Web Mercator (EPSG:3857)": 0.0,
+   "Equal Earth (EPSG:8857)": 0.0,
+   "Difference (pp)": 0.0
+  }
+ ],
+ "area_table_md": "| Continent               |   Web Mercator (EPSG:3857) |   Equal Earth (EPSG:8857) |   Difference (pp) |\n|:------------------------|---------------------------:|--------------------------:|------------------:|\n| Asia                    |                       14.4 |                      23.1 |              -8.7 |\n| Africa                  |                       10.2 |                      22.2 |             -12   |\n| North America           |                       34.6 |                      18.1 |              16.5 |\n| Europe                  |                       31.1 |                      17.1 |              14   |\n| South America           |                        6.4 |                      13.2 |              -6.8 |\n| Oceania                 |                        3.3 |                       6.3 |              -3   |\n| Seven seas (open ocean) |                        0   |                       0   |               0   |",
+ "chg_n_map": 141,
+ "chg_n_countries_data": 167,
+ "chg_falls": 57,
+ "chg_rises": 84,
+ "largest_rise": [
+  "Nicaragua",
+  9.85,
+  26.18,
+  16.34
+ ],
+ "largest_fall": [
+  "Armenia",
+  19.71,
+  6.4,
+  -13.32
+ ],
+ "top5_rise": [
+  [
+   "Nicaragua",
+   16.34
+  ],
+  [
+   "Gambia",
+   13.63
+  ],
+  [
+   "Honduras",
+   9.36
+  ],
+  [
+   "Guatemala",
+   9.15
+  ],
+  [
+   "Lebanon",
+   8.92
+  ]
+ ],
+ "top5_fall": [
+  [
+   "Armenia",
+   -13.32
+  ],
+  [
+   "Kyrgyzstan",
+   -12.2
+  ],
+  [
+   "Moldova",
+   -11.04
+  ],
+  [
+   "Tajikistan",
+   -5.92
+  ],
+  [
+   "Jordan",
+   -5.08
+  ]
+ ],
+ "focus_chg": -2.477253465199831,
+ "focus_chg_on_map": false,
+ "focus_13": 6.69424533550121,
+ "dorling_n": 170,
+ "dorling_big_remit_pop": [
+  [
+   "India",
+   1438069596.0,
+   3.4
+  ],
+  [
+   "China",
+   1410710000.0,
+   0.12
+  ],
+  [
+   "United States of America",
+   336755052.0,
+   0.03
+  ],
+  [
+   "Indonesia",
+   281190067.0,
+   1.06
+  ],
+  [
+   "Pakistan",
+   247504495.0,
+   7.88
+  ],
+  [
+   "Nigeria",
+   227882945.0,
+   4.01
+  ],
+  [
+   "Brazil",
+   211140729.0,
+   0.2
+  ],
+  [
+   "Bangladesh",
+   171466990.0,
+   5.05
+  ]
+ ],
+ "pop_share_remit_ge5": 11.6,
+ "pop_share_remit_lt1": 41.1,
+ "pop_share_remit_nodata": 6.2,
+ "area_share_remit_ge5": 4.2
+}
